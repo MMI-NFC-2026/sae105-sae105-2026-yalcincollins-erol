@@ -28,6 +28,8 @@ Les pages ont un titre principal, un lien d’évitement et des textes alternati
 
 Les neuf JPEG livrés passent de 4 277 382 à 931 289 octets, soit 78 % de réduction. Les exports conservent leurs proportions et utilisent 800 px sur le grand côté des petites cartes, 900 px pour la galerie, 1 080 px pour les photos utilisées aussi comme illustrations des fiches et 1 200 px pour l’accroche. La qualité JPEG est réglée à 78. Les fichiers sources restent accessibles dans le premier commit du kit.
 
+Un nouvel export WebP depuis les fichiers sources conserve ces dimensions et ramène le total des neuf photos à 748 308 octets. Cela représente 20 % de moins que les JPEG optimisés et 82,5 % de moins que les originaux.
+
 L’extrait Pexels de CityXcape est exporté à 640 × 360 px et passe de 32,0 Mo à 2,75 Mo. Le lecteur ne demande pas le fichier vidéo avant la lecture. Cet extrait muet dure 40 secondes. Le kit indique 1 min 30. La piste WebVTT décrit les gestes à l’écran et le crédit figure dans les mentions légales.
 
 ## Le JavaScript
@@ -66,3 +68,9 @@ Le menu utilise `showModal()` sur un dialogue HTML. Le navigateur gère Échap e
 - **Demande reçue par Codex (GPT-6)** « Il faudra faire que la partie pour aujourdjui. », accompagnée de la maquette et du sujet global. Le menu fait partie de l’en-tête du mercredi et doit rester utilisable au clavier.
 - **Choix et contrôle effectué par Codex** Le dialogue HTML conserve les comportements natifs de fermeture et de focus. Contrôles dans Chrome sur les sept pages : ouverture, fermeture par Échap et par le bouton, retour du focus, blocage du défilement et respect de la préférence de mouvement réduit.
 - **Documentation consultée** [MDN – élément `dialog`](https://developer.mozilla.org/fr/docs/Web/HTML/Reference/Elements/dialog).
+
+### 9 décembre 2026 — Photos WebP
+
+- **Commit** « Exporte les photos en WebP pour alléger les pages ».
+- **Demande reçue par Codex (GPT-6)** « Attention a bien exporter les images pour qu elles soient moins volumineuse, comme c est dit dans le sujet. »
+- **Choix et contrôle effectué par Codex** Les fichiers d’origine ont servi à l’encodage pour éviter de recomprimer les JPEG déjà optimisés. Les neuf WebP ont été mesurés. Leur chargement a été contrôlé dans Chrome sur les pages qui les utilisent.

@@ -4,6 +4,8 @@ Toutes les photos viennent d'[Unsplash](https://unsplash.com/?utm_source=sae105_
 
 Fournies en JPEG, 1920 px au plus sur le plus grand côté. À toi de les exporter dans la bonne taille et le bon format.
 
+Les photos intégrées au site portent les mêmes noms avec l’extension `.webp`.
+
 | Fichier | Emplacement | Crédit à reprendre |
 |---|---|---|
 | `accroche.jpg` | Accroche | Photo de [Anton Savinov](https://unsplash.com/@tonchik?utm_source=sae105_kit&utm_medium=referral) sur [Unsplash](https://unsplash.com/photos/a-man-working-on-a-bike-in-a-bike-shop-oMpzHtd5qB0?utm_source=sae105_kit&utm_medium=referral) |

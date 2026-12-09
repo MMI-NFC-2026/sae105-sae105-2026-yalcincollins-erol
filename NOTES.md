@@ -12,6 +12,8 @@ Les sept pages reprennent le contenu du kit. Les fiches ont la même structure e
 
 ## Le CSS
 
+La feuille `src/css/charte.css` reprend les couleurs nommées par rôle, l’échelle de tailles, les espacements et les rayons de la maquette. Grandstander sert aux titres et Lexend au texte courant. Les deux polices sont locales, en WOFF2, et leurs licences sont conservées dans le dépôt.
+
 ## Le défi de ma charte
 
 ## L’accessibilité
@@ -37,3 +39,9 @@ L’extrait Pexels de CityXcape est exporté à 640 × 360 px et passe de 32,0 M
 - **Commit** « Intègre le contenu des sept pages du kit ».
 - **Demande reçue par Codex (GPT-6)** « Il faudra faire que la partie pour aujourdjui. », précisée par « voici le sujet d aujoudhui » avec les PDF. Pour cette étape, la consigne est d’écrire le HTML des sept pages avec leur contenu.
 - **Choix et contrôle effectué par Codex** Navigation partagée, fiches basées sur le même gabarit et textes alternatifs propres aux images. Les sept fichiers passent la validation avec HTML Validate. Des images extraites de la vidéo ont servi à décrire l’action dans la piste WebVTT.
+
+### 9 décembre 2026 — Charte et typographie
+
+- **Commit** « Pose les variables et polices de la charte Ludique ».
+- **Demande reçue par Codex (GPT-6)** « Il faudra faire que la partie pour aujourdjui. », avec la maquette fournie et le PDF. La consigne du mercredi après-midi couvre les variables, les polices et les échelles.
+- **Choix et contrôle effectué par Codex** Les tailles de texte sont en `rem` et les polices sont servies en local. Les styles de titres et de texte reprennent les rôles de la maquette. Chrome a chargé les deux polices sur les sept pages.

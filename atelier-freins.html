@@ -9,12 +9,26 @@
   <title>Régler ses freins à disque · Clé de 15</title>
   <link rel="stylesheet" href="src/css/charte.css">
   <link rel="stylesheet" href="src/css/style.css">
+  <script src="src/js/menu.js" defer></script>
 </head>
 <body>
   <a class="lien-evitement" href="#contenu">Aller au contenu</a>
   <header class="en-tete">
     <div class="en-tete__contenu">
       <a class="marque" href="index.html"><img src="src/icones/cle.svg" alt="" width="24" height="24"> Clé de 15</a>
+      <button class="en-tete__commande" type="button" aria-label="Ouvrir le menu" aria-haspopup="dialog" aria-controls="menu-site" aria-expanded="false" hidden>
+        <img src="src/icones/menu.svg" alt="" width="24" height="24">
+      </button>
+      <dialog class="menu" id="menu-site" aria-labelledby="titre-menu">
+        <div class="menu__panneau">
+          <div class="menu__en-tete">
+            <h2 id="titre-menu">Menu</h2>
+            <form method="dialog">
+              <button class="menu__fermer" type="submit" autofocus>Fermer</button>
+            </form>
+          </div>
+        </div>
+      </dialog>
       <nav class="en-tete__navigation" aria-label="Navigation principale">
         <ul class="en-tete__liste">
           <li class="en-tete__item"><a href="ateliers.html">Les ateliers</a></li>

@@ -22,6 +22,8 @@ Pour le jalon du mercredi, les trois étapes restent une liste ordonnée et les 
 
 ## L’accessibilité
 
+Les pages ont un titre principal, un lien d’évitement et des textes alternatifs pour les photos. Le menu s’ouvre au clavier, place le focus sur Fermer et rend le focus au bouton qui l’a ouvert. Les commandes du menu mesurent au moins 44 px et l’animation est supprimée quand l’utilisateur préfère réduire les mouvements.
+
 ## Le poids des pages
 
 Les neuf JPEG livrés passent de 4 277 382 à 931 289 octets, soit 78 % de réduction. Les exports conservent leurs proportions et utilisent 800 px sur le grand côté des petites cartes, 900 px pour la galerie, 1 080 px pour les photos utilisées aussi comme illustrations des fiches et 1 200 px pour l’accroche. La qualité JPEG est réglée à 78. Les fichiers sources restent accessibles dans le premier commit du kit.
@@ -29,6 +31,8 @@ Les neuf JPEG livrés passent de 4 277 382 à 931 289 octets, soit 78 % de rédu
 L’extrait Pexels de CityXcape est exporté à 640 × 360 px et passe de 32,0 Mo à 2,75 Mo. Le lecteur ne demande pas le fichier vidéo avant la lecture. Cet extrait muet dure 40 secondes. Le kit indique 1 min 30. La piste WebVTT décrit les gestes à l’écran et le crédit figure dans les mentions légales.
 
 ## Le JavaScript
+
+Le menu utilise `showModal()` sur un dialogue HTML. Le navigateur gère Échap et rend le contenu arrière inactif. La feuille de style bloque le défilement tant que le menu est ouvert. En l’absence de JavaScript, les liens de navigation restent visibles dans l’en-tête. Le carrousel est prévu pour le jeudi.
 
 ## L’IA
 
@@ -55,3 +59,10 @@ L’extrait Pexels de CityXcape est exporté à 640 × 360 px et passe de 32,0 M
 - **Commit** « Met en forme l’accueil et le pied de page ».
 - **Demande reçue par Codex (GPT-6)** « Voici au besoin la maquette » et « Il faudra faire que la partie pour aujourdjui. » Le jalon du mercredi après-midi demande que l’accueil ressemble à son template.
 - **Choix et contrôle effectué par Codex** Les sections reprennent la palette et les espacements de Figma. L’accueil a été contrôlé dans Chrome sur des largeurs de 240 à 768 px. La flèche de la variante contour a été reprise du bouton correspondant dans Figma.
+
+### 9 décembre 2026 — Menu mobile
+
+- **Commit** « Rend le menu mobile rétractable et accessible ».
+- **Demande reçue par Codex (GPT-6)** « Il faudra faire que la partie pour aujourdjui. », accompagnée de la maquette et du sujet global. Le menu fait partie de l’en-tête du mercredi et doit rester utilisable au clavier.
+- **Choix et contrôle effectué par Codex** Le dialogue HTML conserve les comportements natifs de fermeture et de focus. Contrôles dans Chrome sur les sept pages : ouverture, fermeture par Échap et par le bouton, retour du focus, blocage du défilement et respect de la préférence de mouvement réduit.
+- **Documentation consultée** [MDN – élément `dialog`](https://developer.mozilla.org/fr/docs/Web/HTML/Reference/Elements/dialog).

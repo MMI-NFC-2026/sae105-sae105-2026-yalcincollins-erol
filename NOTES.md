@@ -14,7 +14,11 @@ Les sept pages reprennent le contenu du kit. Les fiches ont la même structure e
 
 La feuille `src/css/charte.css` reprend les couleurs nommées par rôle, l’échelle de tailles, les espacements et les rayons de la maquette. Grandstander sert aux titres et Lexend au texte courant. Les deux polices sont locales, en WOFF2, et leurs licences sont conservées dans le dépôt.
 
+La feuille `src/css/style.css` pose les composants de l’accueil et le pied de page. La colonne reste fluide et les images de cartes sont recadrées par `object-fit` en conservant leurs proportions.
+
 ## Le défi de ma charte
+
+Pour le jalon du mercredi, les trois étapes restent une liste ordonnée et les cartes restent de niveau. Le redressement des cartes et les compteurs CSS sont prévus dans le jalon du jeudi.
 
 ## L’accessibilité
 
@@ -45,3 +49,9 @@ L’extrait Pexels de CityXcape est exporté à 640 × 360 px et passe de 32,0 M
 - **Commit** « Pose les variables et polices de la charte Ludique ».
 - **Demande reçue par Codex (GPT-6)** « Il faudra faire que la partie pour aujourdjui. », avec la maquette fournie et le PDF. La consigne du mercredi après-midi couvre les variables, les polices et les échelles.
 - **Choix et contrôle effectué par Codex** Les tailles de texte sont en `rem` et les polices sont servies en local. Les styles de titres et de texte reprennent les rôles de la maquette. Chrome a chargé les deux polices sur les sept pages.
+
+### 9 décembre 2026 — Accueil et pied de page
+
+- **Commit** « Met en forme l’accueil et le pied de page ».
+- **Demande reçue par Codex (GPT-6)** « Voici au besoin la maquette » et « Il faudra faire que la partie pour aujourdjui. » Le jalon du mercredi après-midi demande que l’accueil ressemble à son template.
+- **Choix et contrôle effectué par Codex** Les sections reprennent la palette et les espacements de Figma. L’accueil a été contrôlé dans Chrome sur des largeurs de 240 à 768 px. La flèche de la variante contour a été reprise du bouton correspondant dans Figma.

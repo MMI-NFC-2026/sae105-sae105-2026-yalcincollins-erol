@@ -12,7 +12,11 @@
 
 - **Nom** : Erol YALCIN-COLLINS
 - **Groupe** : Gr B2
-- **URL du site** :
+- **URL du site** : à renseigner lors de la mise en ligne du vendredi 11 décembre.
 - **URL Figma** : https://www.figma.com/design/MZr5UzzjYW4jhWM6yc0Bt5
 
 Les quatre champs sont obligatoires. Complète l’adresse de ton site dès ta première mise en ligne.
+
+## Aperçu local
+
+Depuis le dossier du dépôt, lance un serveur statique, par exemple avec `python -m http.server 8000`, puis ouvre [l’accueil local](http://localhost:8000/index.html). Le serveur local permet aussi de vérifier la vidéo et sa piste de sous-titres.

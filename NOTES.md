@@ -30,6 +30,8 @@ Les neuf JPEG livrés passent de 4 277 382 à 931 289 octets, soit 78 % de rédu
 
 Un nouvel export WebP depuis les fichiers sources conserve ces dimensions et ramène le total des neuf photos à 748 308 octets. Cela représente 20 % de moins que les JPEG optimisés et 82,5 % de moins que les originaux.
 
+L’image d’accroche est disponible en trois largeurs. À 360 px de largeur d’écran, Chrome charge 43 ko si la densité vaut 1 et 86 ko si elle vaut 2. La version large pèse 160 ko. L’affiche de la vidéo réutilise la version de 768 px.
+
 L’extrait Pexels de CityXcape est exporté à 640 × 360 px et passe de 32,0 Mo à 2,75 Mo. Le lecteur ne demande pas le fichier vidéo avant la lecture. Cet extrait muet dure 40 secondes. Le kit indique 1 min 30. La piste WebVTT décrit les gestes à l’écran et le crédit figure dans les mentions légales.
 
 ## Le JavaScript
@@ -74,3 +76,9 @@ Le menu utilise `showModal()` sur un dialogue HTML. Le navigateur gère Échap e
 - **Commit** « Exporte les photos en WebP pour alléger les pages ».
 - **Demande reçue par Codex (GPT-6)** « Attention a bien exporter les images pour qu elles soient moins volumineuse, comme c est dit dans le sujet. »
 - **Choix et contrôle effectué par Codex** Les fichiers d’origine ont servi à l’encodage pour éviter de recomprimer les JPEG déjà optimisés. Les neuf WebP ont été mesurés. Leur chargement a été contrôlé dans Chrome sur les pages qui les utilisent.
+
+### 9 décembre 2026 — Tailles de l’image d’accueil
+
+- **Commit** « Adapte la taille de l’image d’accueil à l’écran ».
+- **Demande reçue par Codex (GPT-6)** « Attention a bien exporter les images pour qu elles soient moins volumineuse, comme c est dit dans le sujet. »
+- **Choix et contrôle effectué par Codex** `srcset` propose trois tailles et `sizes` indique l’espace occupé par l’image. Chrome a chargé une seule version par affichage, y compris sur les écrans de densités 1, 2 et 3.

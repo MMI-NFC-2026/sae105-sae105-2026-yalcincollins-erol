@@ -46,7 +46,16 @@
         <h1>Votre vélo, vos mains, nos outils.</h1>
         <p class="introduction">Chaque semaine, des bénévoles vous aident à réparer vous-même votre vélo. Pas de devis, pas de jargon : on apprend en faisant.</p>
         <a class="bouton" href="#prochains-ateliers">Voir les prochains ateliers <img src="src/icones/fleche.svg" alt="" width="24" height="24"></a>
-        <img class="accroche__image" src="medias/accroche.webp" alt="Un vélo orange sur un pied de réparation dans un atelier." width="1200" height="800">
+        <img
+          class="accroche__image"
+          src="medias/accroche.webp"
+          srcset="medias/accroche-480.webp 480w, medias/accroche-768.webp 768w, medias/accroche.webp 1200w"
+          sizes="(min-width: 40rem) 37rem, (min-width: 343px) calc(100vw - 3rem), 86vw"
+          alt="Un vélo orange sur un pied de réparation dans un atelier."
+          width="1200"
+          height="800"
+          fetchpriority="high"
+        >
       </div>
     </section>
     <section class="prochains-ateliers" id="prochains-ateliers">

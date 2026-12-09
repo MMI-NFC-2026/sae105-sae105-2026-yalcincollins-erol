@@ -82,3 +82,9 @@ Le menu utilise `showModal()` sur un dialogue HTML. Le navigateur gère Échap e
 - **Commit** « Adapte la taille de l’image d’accueil à l’écran ».
 - **Demande reçue par Codex (GPT-6)** « Attention a bien exporter les images pour qu elles soient moins volumineuse, comme c est dit dans le sujet. »
 - **Choix et contrôle effectué par Codex** `srcset` propose trois tailles et `sizes` indique l’espace occupé par l’image. Chrome a chargé une seule version par affichage, y compris sur les écrans de densités 1, 2 et 3.
+
+### 9 décembre 2026 — Logos des partenaires
+
+- **Commit** « Dessine les logos des quatre partenaires ».
+- **Demande reçue par Codex (GPT-6)** Vérifier et intégrer les logos des partenaires.
+- **Choix et contrôle effectué par Codex** Le kit demande de dessiner les logos de ses quatre partenaires fictifs. Chaque SVG associe un symbole et le nom du partenaire. Les quatre images et leurs textes alternatifs ont été vérifiés dans Chrome à 240, 360 et 800 px.

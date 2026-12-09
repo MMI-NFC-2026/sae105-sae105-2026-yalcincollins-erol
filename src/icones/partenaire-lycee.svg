@@ -1,5 +1,7 @@
-<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-<g id="Logo partenaire">
-<path id="book-open" d="M16 6.66667V28M16 28C15.379 27.172 14.5738 26.5 13.6481 26.0372C12.7224 25.5743 11.7016 25.3333 10.6667 25.3333H5.332C4.62499 25.333 3.94705 25.0519 3.44724 24.5518C2.94744 24.0518 2.66667 23.3737 2.66667 22.6667V6.66667C2.66667 5.95942 2.94762 5.28115 3.44772 4.78105C3.94781 4.28095 4.62609 4 5.33333 4H10.6667C11.7016 4 12.7224 4.24097 13.6481 4.70382C14.5738 5.16667 15.379 5.83869 16 6.66667C16.6213 5.83918 17.4266 5.16767 18.3523 4.70529C19.278 4.24291 20.2986 4.00236 21.3333 4.00267L26.668 4C27.375 4.00035 28.0529 4.28146 28.5528 4.78152C29.0526 5.28158 29.3333 5.95965 29.3333 6.66667V22.6667C29.3333 23.3737 29.0526 24.0518 28.5528 24.5518C28.0529 25.0519 27.375 25.333 26.668 25.3333H21.3333C20.2984 25.3333 19.2776 25.5743 18.3519 26.0372C17.4262 26.5 16.621 27.172 16 28Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1F1A33"/>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="96" viewBox="0 0 240 96">
+  <rect x="14" y="19" width="58" height="58" rx="13" fill="#27395e"/>
+  <path d="M25 48h36m-32 0V37m28 11V37m-28 2c8 7 20 7 28 0" fill="none" stroke="#ffdca0" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M43 64c-4-4-10-6-18-6v-6c8 0 14 2 18 6 4-4 10-6 18-6v6c-8 0-14 2-18 6Z" fill="#dbe9ff"/>
+  <text x="86" y="37" fill="#27395e" font-family="Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="2">LYCÉE DES</text>
+  <text x="84" y="65" fill="#27395e" font-family="Georgia, serif" font-size="23" font-weight="700">Deux-Rives</text>
 </svg>

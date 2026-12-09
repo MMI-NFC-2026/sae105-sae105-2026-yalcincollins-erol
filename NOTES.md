@@ -88,3 +88,10 @@ Le menu utilise `showModal()` sur un dialogue HTML. Le navigateur gère Échap e
 - **Commit** « Dessine les logos des quatre partenaires ».
 - **Demande reçue par Codex (GPT-6)** Vérifier et intégrer les logos des partenaires.
 - **Choix et contrôle effectué par Codex** Le kit demande de dessiner les logos de ses quatre partenaires fictifs. Chaque SVG associe un symbole et le nom du partenaire. Les quatre images et leurs textes alternatifs ont été vérifiés dans Chrome à 240, 360 et 800 px.
+
+### 9 décembre 2026 — Plan de Montbéliard
+
+- **Commit** « Ajoute un plan de Montbéliard à la page Contact ».
+- **Demande reçue par Codex (GPT-6)** Ajouter une image de la carte dans la rubrique « Nous trouver ».
+- **Choix et contrôle effectué par Codex** Le géocodage de l’IGN renvoie d’autres rues pour l’adresse du kit. L’extrait montre le centre de Montbéliard sans repère d’adresse. Le fichier WebP de 900 × 480 px pèse 153 ko. L’affichage, le lien d’agrandissement et le crédit ont été vérifiés dans Chrome à 360 et 800 px.
+- **Source cartographique** [Plan IGN, Licence Ouverte 2.0](https://www.data.gouv.fr/datasets/plan-ign).

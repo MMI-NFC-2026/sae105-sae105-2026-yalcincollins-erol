@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<!-- Code généré avec Codex (GPT-6). Demande : « Il faudra faire que la partie pour aujourdjui. »
+     Périmètre précisé par « voici le sujet d aujoudhui » et les deux PDF. Voir NOTES.md. -->
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Contactez l’atelier Clé de 15, inscrivez-vous à un atelier ou adhérez à l’association.">
+  <title>Contact et adhésion · Clé de 15</title>
+</head>
+<body>
+  <a class="lien-evitement" href="#contenu">Aller au contenu</a>
+  <header class="en-tete">
+    <div class="en-tete__contenu">
+      <a class="marque" href="index.html"><img src="src/icones/cle.svg" alt="" width="24" height="24"> Clé de 15</a>
+      <nav class="en-tete__navigation" aria-label="Navigation principale">
+        <ul class="en-tete__liste">
+          <li class="en-tete__item"><a href="ateliers.html">Les ateliers</a></li>
+          <li class="en-tete__item"><a href="association.html">L’association</a></li>
+          <li class="en-tete__item"><a href="contact.html" aria-current="page">Contact et adhésion</a></li>
+          <li class="en-tete__item"><a href="mentions-legales.html">Mentions légales</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="contenu" tabindex="-1" class="page">
+    <div class="page__contenu">
+      <nav class="fil-ariane" aria-label="Fil d’Ariane">
+        <ol class="fil-ariane__liste">
+          <li><a href="index.html">Accueil</a></li>
+          <li aria-current="page">Contact et adhésion</li>
+        </ol>
+      </nav>
+      <h1>Contact et adhésion</h1>
+      <p class="introduction">Une question, une inscription, un vélo à donner ? Écrivez-nous : un bénévole vous répond sous 48 heures.</p>
+      <form class="contact" action="contact.html" method="post" id="adhesion">
+        <div class="contact__champ">
+          <label for="nom">Nom</label>
+          <input type="text" id="nom" name="nom" autocomplete="name" placeholder="Votre nom" required>
+        </div>
+        <div class="contact__champ">
+          <label for="courriel">Courriel</label>
+          <input type="email" id="courriel" name="courriel" autocomplete="email" placeholder="vous@exemple.fr" aria-describedby="aide-courriel" required>
+          <p id="aide-courriel">Pour vous répondre — jamais transmis.</p>
+        </div>
+        <div class="contact__champ">
+          <label for="telephone">Téléphone (facultatif)</label>
+          <input type="tel" id="telephone" name="telephone" autocomplete="tel" placeholder="Votre numéro">
+        </div>
+        <div class="contact__champ">
+          <label for="objet">Objet</label>
+          <select id="objet" name="objet" required>
+            <option value="adhesion">Adhésion</option>
+            <option value="inscription">Inscription à un atelier</option>
+            <option value="don">Don de vélo</option>
+            <option value="autre">Autre</option>
+          </select>
+        </div>
+        <div class="contact__champ">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Votre message…" required></textarea>
+        </div>
+        <label class="contact__consentement">
+          <input type="checkbox" name="consentement" required>
+          <span>J’accepte que mes données servent uniquement à traiter ma demande.</span>
+        </label>
+        <button class="bouton" type="submit">Envoyer le message <img src="src/icones/fleche.svg" alt="" width="24" height="24"></button>
+      </form>
+      <section class="coordonnees">
+        <h2>Nous trouver</h2>
+        <address class="coordonnees__contact">
+          <ul>
+            <li><img src="src/icones/lieu.svg" alt="" width="16" height="16"> 14 rue de la Côte, 25200 Montbéliard</li>
+            <li><img src="src/icones/horloge.svg" alt="" width="16" height="16"> mercredi 17 h – 20 h · samedi 9 h 30 – 12 h 30</li>
+            <li><img src="src/icones/courriel.svg" alt="" width="16" height="16"> <a href="mailto:bonjour@cle-de-15.fr">bonjour@cle-de-15.fr</a></li>
+            <li><img src="src/icones/telephone.svg" alt="" width="16" height="16"> <a href="tel:+33353010015">03&nbsp;53&nbsp;01&nbsp;00&nbsp;15</a></li>
+          </ul>
+        </address>
+        <div class="coordonnees__plan">
+          <img src="src/icones/lieu-grand.svg" alt="" width="24" height="24">
+          <p><strong>Rendez-vous à l’atelier</strong></p>
+          <p>14 rue de la Côte<br>25200 Montbéliard</p>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="pied-page">
+    <div class="pied-page__contenu">
+      <a class="marque marque--inverse" href="index.html"><img src="src/icones/cle-inverse.svg" alt="" width="24" height="24"> Clé de 15</a>
+      <address class="pied-page__adresse">
+        <strong>Atelier vélo participatif</strong>
+        <span>14 rue de la Côte, 25200 Montbéliard</span>
+        <span>mercredi 17 h – 20 h · samedi 9 h 30 – 12 h 30</span>
+      </address>
+      <ul class="pied-page__contacts">
+        <li><a href="mailto:bonjour@cle-de-15.fr"><img src="src/icones/courriel-inverse.svg" alt="" width="20" height="20"> bonjour@cle-de-15.fr</a></li>
+        <li><a href="tel:+33353010015"><img src="src/icones/telephone-inverse.svg" alt="" width="20" height="20"> 03&nbsp;53&nbsp;01&nbsp;00&nbsp;15</a></li>
+      </ul>
+      <nav class="pied-page__navigation" aria-label="Liens de pied de page">
+        <ul class="pied-page__liste">
+          <li class="pied-page__item"><a href="ateliers.html">Les ateliers</a></li>
+          <li class="pied-page__item"><a href="association.html">L’association</a></li>
+          <li class="pied-page__item"><a href="contact.html" aria-current="page">Contact et adhésion</a></li>
+          <li class="pied-page__item"><a href="mentions-legales.html">Mentions légales</a></li>
+        </ul>
+      </nav>
+      <p class="pied-page__copyright">© 2027 Clé de 15 — association loi 1901</p>
+    </div>
+  </footer>
+</body>
+</html>

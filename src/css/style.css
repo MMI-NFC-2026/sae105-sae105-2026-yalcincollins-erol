@@ -262,6 +262,31 @@ html:has(.menu[open]) {
   border-radius: var(--rayon-carte);
 }
 
+.bourse {
+  padding-block-end: var(--espace-48);
+}
+
+.bourse__encart {
+  display: grid;
+  justify-items: start;
+  gap: var(--espace-12);
+  padding: clamp(var(--espace-16), 6.7vw, var(--espace-24));
+  border-radius: var(--rayon-carte);
+  background: var(--couleur-accent-secondaire);
+}
+
+.bourse__info {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--espace-8);
+  font-weight: var(--graisse-forte);
+}
+
+.bourse__info img {
+  flex: none;
+  margin-block-start: 3px;
+}
+
 .prochains-ateliers {
   background: var(--couleur-surface-alternative);
 }

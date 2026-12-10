@@ -105,3 +105,4 @@ Le carrousel présente une carte à la fois et boucle entre les trois ateliers. 
 - **Commits** « Annonce la bourse aux vélos (closes #1) » et « Met en forme les pages et anime les ateliers ».
 - **Demande reçue par Codex (GPT-6)** Traiter la demande de Léa Morel sur le site et dans Figma, mettre en forme les pages intérieures et réaliser le défi Ludique puis le carrousel.
 - **Choix effectués par Codex** Réemploi des couleurs, polices et composants de la charte. Le bouton de l’annonce cible le formulaire existant. Les cartes du carrousel partagent le même emplacement pour que les commandes restent à la même hauteur.
+- **Ticket GitHub** La demande de Léa porte le numéro #2 dans ce dépôt. Le commit « Relie l’annonce au ticket client (closes #2) » rattache la modification à ce ticket. La pull request Feedback porte le numéro #1.

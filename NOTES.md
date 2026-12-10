@@ -6,6 +6,8 @@ Pour chaque section, note au fil de la semaine tes choix et tes difficultés : 
 
 Le cadre Accueil de 360 px fournit la référence mobile. Les cadres des six autres pages ont servi à relever l’ordre des sections, ainsi que les icônes et les emplacements des images. La rubrique Nous trouver reprend l’encart d’adresse montré dans Figma.
 
+Le jeudi, l’encart jaune de la bourse est ajouté sous l’accroche avec le bouton principal de la charte. Le prototype relie ce bouton à l’écran Contact, où la liste des objets inclut la bourse. L’accueil montre le premier atelier du carrousel et ses deux commandes.
+
 ## Le HTML
 
 Les sept pages reprennent le contenu du kit. Les fiches ont la même structure et les six ateliers figurent dans la liste. Les deux ateliers qui disposent d’une fiche sont reliés depuis les cartes et leurs pages de détail. Les filtres et le formulaire sont structurés en HTML, avec des libellés, des types de champs et les champs obligatoires.
@@ -14,11 +16,11 @@ Les sept pages reprennent le contenu du kit. Les fiches ont la même structure e
 
 La feuille `src/css/charte.css` reprend les couleurs nommées par rôle, l’échelle de tailles, les espacements et les rayons de la maquette. Grandstander sert aux titres et Lexend au texte courant. Les deux polices sont locales, en WOFF2, et leurs licences sont conservées dans le dépôt.
 
-La feuille `src/css/style.css` pose les composants de l’accueil et le pied de page. La colonne reste fluide et les images de cartes sont recadrées par `object-fit` en conservant leurs proportions.
+La feuille `src/css/style.css` pose les composants de l’accueil, le pied de page et la mise en forme des pages intérieures. Les filtres, les informations pratiques des fiches et la citation de l’association reprennent les fonds et les rayons de la charte. La colonne reste fluide et `object-fit` recadre les images de cartes en conservant leurs proportions.
 
 ## Le défi de ma charte
 
-Pour le jalon du mercredi, les trois étapes restent une liste ordonnée et les cartes restent de niveau. Le redressement des cartes et les compteurs CSS sont prévus dans le jalon du jeudi.
+Sur l’accueil et la liste des ateliers, `rotate` incline les cartes en alternance. Elles se redressent au survol ou à la prise de focus avec une transition de 180 ms. La préférence de mouvement réduit désactive l’inclinaison et la transition. Sur l’accueil, `counter()` numérote les trois étapes de la liste « Comment ça marche ».
 
 ## L’accessibilité
 
@@ -36,7 +38,9 @@ L’extrait Pexels de CityXcape est exporté à 640 × 360 px et passe de 32,0 M
 
 ## Le JavaScript
 
-Le menu utilise `showModal()` sur un dialogue HTML. Le navigateur gère Échap et rend le contenu arrière inactif. La feuille de style bloque le défilement tant que le menu est ouvert. En l’absence de JavaScript, les liens de navigation restent visibles dans l’en-tête. Le carrousel est prévu pour le jeudi.
+Le menu utilise `showModal()` sur un dialogue HTML. Le navigateur gère Échap et rend le contenu arrière inactif. La feuille de style bloque le défilement tant que le menu est ouvert. En l’absence de JavaScript, les liens de navigation restent visibles dans l’en-tête.
+
+Le carrousel présente une carte à la fois et boucle entre les trois ateliers. Les boutons natifs répondent à Entrée et Espace, et les flèches gauche et droite fonctionnent lorsque le focus est sur les commandes. Une zone de statut annonce le numéro et le titre de la carte. Sans JavaScript, les trois cartes s’affichent à la suite.
 
 ## L’IA
 
@@ -95,3 +99,9 @@ Le menu utilise `showModal()` sur un dialogue HTML. Le navigateur gère Échap e
 - **Demande reçue par Codex (GPT-6)** Ajouter une image de la carte dans la rubrique « Nous trouver ».
 - **Choix et contrôle effectué par Codex** Le géocodage de l’IGN renvoie d’autres rues pour l’adresse du kit. L’extrait montre le centre de Montbéliard sans repère d’adresse. Le fichier WebP de 900 × 480 px pèse 153 ko. L’affichage, le lien d’agrandissement et le crédit ont été vérifiés dans Chrome à 360 et 800 px.
 - **Source cartographique** [Plan IGN, Licence Ouverte 2.0](https://www.data.gouv.fr/datasets/plan-ign).
+
+### 10 décembre 2026 — Demande client et mise en forme du jeudi
+
+- **Commits** « Annonce la bourse aux vélos (closes #1) » et « Met en forme les pages et anime les ateliers ».
+- **Demande reçue par Codex (GPT-6)** Traiter la demande de Léa Morel sur le site et dans Figma, mettre en forme les pages intérieures et réaliser le défi Ludique puis le carrousel.
+- **Choix effectués par Codex** Réemploi des couleurs, polices et composants de la charte. Le bouton de l’annonce cible le formulaire existant. Les cartes du carrousel partagent le même emplacement pour que les commandes restent à la même hauteur.

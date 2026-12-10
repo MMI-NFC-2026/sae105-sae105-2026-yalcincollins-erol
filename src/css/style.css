@@ -302,11 +302,66 @@ html:has(.menu[open]) {
   inline-size: 100%;
 }
 
+.carrousel__cartes--actif > .carte-atelier {
+  grid-area: 1 / 1;
+  visibility: hidden;
+}
+
+.carrousel__cartes--actif > .carrousel__carte--visible {
+  visibility: visible;
+}
+
+.carrousel__commandes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--espace-8);
+  inline-size: 100%;
+}
+
+.carrousel__commandes .bouton {
+  padding: var(--espace-8) var(--espace-16);
+  border-width: var(--bordure);
+  background: var(--couleur-surface);
+}
+
+.carrousel__precedent img {
+  rotate: 180deg;
+}
+
+.carrousel__annonce {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
 .carte-atelier {
   position: relative;
   border: var(--bordure) solid var(--couleur-bordure);
   border-radius: var(--rayon-carte);
   background: var(--couleur-surface);
+}
+
+.liste-ateliers > .carte-atelier {
+  rotate: -1.5deg;
+  transition: rotate 180ms ease-out;
+}
+
+.liste-ateliers > .carte-atelier:nth-child(even) {
+  rotate: 1.5deg;
+}
+
+.liste-ateliers > .carte-atelier:focus-within {
+  rotate: 0deg;
+}
+
+@media (hover: hover) {
+  .liste-ateliers > .carte-atelier:hover {
+    rotate: 0deg;
+  }
 }
 
 .carte-atelier__image {
@@ -357,16 +412,44 @@ html:has(.menu[open]) {
   display: grid;
   gap: var(--espace-24);
   margin: 0;
-  padding-inline-start: var(--espace-32);
+  padding: 0;
+  counter-reset: etape;
 }
 
 .marche__etape {
-  padding-inline-start: var(--espace-8);
+  position: relative;
+  min-block-size: 2.5rem;
+  padding-inline-start: calc(2.5rem + var(--espace-16));
+  counter-increment: etape;
 }
 
 .marche__etape::marker {
+  content: "";
+}
+
+.marche__etape::before {
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline-start: 0;
+  display: grid;
+  place-items: center;
+  inline-size: 2.5rem;
+  block-size: 2.5rem;
+  border-radius: var(--rayon-pilule);
+  background: var(--couleur-accent-secondaire);
   color: var(--couleur-accent);
-  font-weight: var(--graisse-forte);
+  font: var(--graisse-titre-forte) var(--texte-27)/1 var(--police-titre);
+  rotate: 6deg;
+  content: counter(etape);
+  content: counter(etape) / "";
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .liste-ateliers > .carte-atelier,
+  .liste-ateliers > .carte-atelier:nth-child(even) {
+    rotate: none;
+    transition: none;
+  }
 }
 
 .marche__etape h3 {
@@ -396,11 +479,15 @@ html:has(.menu[open]) {
 .page__contenu {
   display: grid;
   gap: var(--espace-24);
-  padding-block: var(--espace-24) var(--espace-48);
+  padding-block: var(--espace-16) var(--espace-48);
 }
 
 .page h2 {
   font-size: var(--texte-27);
+}
+
+.page .fiche h2 {
+  font-size: var(--texte-33);
 }
 
 .fil-ariane {
@@ -441,11 +528,127 @@ html:has(.menu[open]) {
   font-size: var(--texte-14);
 }
 
+.ateliers,
+.coordonnees {
+  display: grid;
+  gap: var(--espace-24);
+}
+
+.fiche__en-tete,
+.fiche__section,
+.fiche__infos,
+.fiche__details,
+.association__section,
+.mentions__section {
+  display: grid;
+  justify-items: start;
+  gap: var(--espace-16);
+}
+
+.fiche__en-tete {
+  gap: var(--espace-12);
+}
+
+.fiche,
+.fiche__infos {
+  gap: var(--espace-32);
+}
+
+.fiche__details,
+.citation {
+  padding: var(--espace-24);
+  border-radius: var(--rayon-carte);
+  background: var(--couleur-surface-alternative);
+}
+
+.fiche__details {
+  inline-size: 100%;
+}
+
+.fiche__details dt {
+  margin-block-end: var(--espace-4);
+  color: var(--couleur-texte-secondaire);
+  font-size: var(--texte-14);
+  font-weight: var(--graisse-forte);
+}
+
+.fiche__section > .carte-atelier,
+.galerie,
+.partenaires {
+  inline-size: 100%;
+}
+
+.fiche__objectifs,
+.equipe,
+.coordonnees__contact ul {
+  display: grid;
+  gap: var(--espace-16);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.fiche__objectifs li,
+.equipe__membre,
+.coordonnees__contact li {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--espace-12);
+}
+
+.fiche__objectifs img,
+.coordonnees__contact img {
+  flex: none;
+  margin-block-start: var(--espace-4);
+}
+
+.galerie {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--espace-16);
+}
+
+.galerie__image {
+  inline-size: 100%;
+  aspect-ratio: 1;
+  border-radius: var(--rayon-carte);
+  object-fit: cover;
+}
+
+.citation {
+  display: grid;
+  gap: var(--espace-12);
+}
+
+.citation blockquote {
+  font: var(--graisse-titre) var(--texte-21)/var(--interligne-petit-titre) var(--police-titre);
+}
+
+.citation__auteur {
+  color: var(--couleur-texte-secondaire);
+  font-size: var(--texte-14);
+}
+
+.equipe__membre {
+  align-items: center;
+}
+
+.equipe__initiales {
+  display: grid;
+  flex: 0 0 var(--cible-large);
+  place-items: center;
+  block-size: var(--cible-large);
+  border-radius: var(--rayon-pilule);
+  background: var(--couleur-accent-secondaire);
+  font-family: var(--police-titre);
+  font-weight: var(--graisse-titre-forte);
+}
+
 .partenaires {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 8rem), 1fr));
   gap: var(--espace-12);
-  margin: var(--espace-16) 0 0;
+  margin: 0;
   padding: 0;
 }
 
@@ -461,19 +664,38 @@ html:has(.menu[open]) {
 
 .contact,
 .contact__champ,
+.filtres__champ,
 .filtres__champs {
   display: grid;
-  gap: var(--espace-8);
+  gap: var(--espace-4);
 }
 
-.contact,
+.contact {
+  gap: var(--espace-24);
+}
+
+.filtres {
+  padding: var(--espace-24) var(--espace-16);
+  border-radius: var(--rayon-carte);
+  background: var(--couleur-surface-alternative);
+}
+
 .filtres__champs {
   gap: var(--espace-16);
-}
-
-.filtres__champs {
   min-inline-size: 0;
   margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.filtres__champs legend {
+  margin-block-end: var(--espace-16);
+  padding: 0;
+  font: var(--graisse-titre) var(--texte-21)/var(--interligne-petit-titre) var(--police-titre);
+}
+
+.contact:target {
+  scroll-margin-block-start: var(--espace-24);
 }
 
 .contact__champ p {
@@ -493,4 +715,15 @@ html:has(.menu[open]) {
   block-size: var(--espace-24);
   margin: 0;
   accent-color: var(--couleur-accent);
+}
+
+.contact > .bouton {
+  justify-self: start;
+}
+
+.credits {
+  display: grid;
+  gap: var(--espace-4);
+  margin: 0;
+  padding-inline-start: var(--espace-24);
 }

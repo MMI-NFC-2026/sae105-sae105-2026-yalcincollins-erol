@@ -52,18 +52,22 @@
       <form class="filtres" action="ateliers.html" method="get">
         <fieldset class="filtres__champs">
           <legend>Filtrer les ateliers</legend>
-          <label for="niveau">Niveau</label>
-          <select id="niveau" name="niveau">
-            <option value="">Tous</option>
-            <option value="debutant">Débutant</option>
-            <option value="intermediaire">Intermédiaire</option>
-            <option value="confirme">Confirmé</option>
-          </select>
-          <label for="mois">Mois</label>
-          <select id="mois" name="mois">
-            <option value="2027-01">Janvier 2027</option>
-            <option value="2027-02">Février 2027</option>
-          </select>
+          <div class="filtres__champ">
+            <label for="niveau">Niveau</label>
+            <select id="niveau" name="niveau">
+              <option value="">Tous</option>
+              <option value="debutant">Débutant</option>
+              <option value="intermediaire">Intermédiaire</option>
+              <option value="confirme">Confirmé</option>
+            </select>
+          </div>
+          <div class="filtres__champ">
+            <label for="mois">Mois</label>
+            <select id="mois" name="mois">
+              <option value="2027-01">Janvier 2027</option>
+              <option value="2027-02">Février 2027</option>
+            </select>
+          </div>
           <button class="bouton" type="submit">Filtrer <img src="src/icones/fleche.svg" alt="" width="24" height="24"></button>
         </fieldset>
       </form>

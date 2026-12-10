@@ -10,6 +10,7 @@
   <link rel="stylesheet" href="src/css/charte.css">
   <link rel="stylesheet" href="src/css/style.css">
   <script src="src/js/menu.js" defer></script>
+  <script src="src/js/carrousel.js" defer></script>
 </head>
 <body>
   <a class="lien-evitement" href="#contenu">Aller au contenu</a>
@@ -73,11 +74,11 @@
         <a class="bouton" href="contact.html#adhesion">Déposer un vélo à vendre <img src="src/icones/fleche.svg" alt="" width="24" height="24"></a>
       </div>
     </section>
-    <section class="prochains-ateliers" id="prochains-ateliers">
+    <section class="prochains-ateliers" id="prochains-ateliers" aria-labelledby="titre-prochains-ateliers">
       <div class="section__contenu prochains-ateliers__contenu">
-        <h2>Les prochains ateliers</h2>
+        <h2 id="titre-prochains-ateliers">Les prochains ateliers</h2>
         <p>Gratuits pour les adhérents, 5 € sinon. Huit places par atelier : pensez à vous inscrire.</p>
-        <div class="liste-ateliers">
+        <div class="liste-ateliers carrousel__cartes" id="cartes-prochains-ateliers">
           <article class="carte-atelier">
             <img class="carte-atelier__image" src="medias/item-3-reparer-une-crevaison.webp" alt="Une personne manipule le pneu d’une roue de vélo." width="1080" height="719" loading="lazy">
             <div class="carte-atelier__contenu">
@@ -115,6 +116,15 @@
             </div>
           </article>
         </div>
+        <div class="carrousel__commandes" hidden>
+          <button class="bouton bouton--contour carrousel__precedent" type="button" aria-controls="cartes-prochains-ateliers">
+            <img src="src/icones/fleche-contour.svg" alt="" width="24" height="24"> Précédent
+          </button>
+          <button class="bouton bouton--contour carrousel__suivant" type="button" aria-controls="cartes-prochains-ateliers">
+            Suivant <img src="src/icones/fleche-contour.svg" alt="" width="24" height="24">
+          </button>
+        </div>
+        <p class="carrousel__annonce" role="status"></p>
         <a class="bouton bouton--contour" href="ateliers.html">Tous les ateliers de janvier <img src="src/icones/fleche-contour.svg" alt="" width="24" height="24"></a>
       </div>
     </section>

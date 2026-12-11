@@ -15,6 +15,8 @@
 - **URL du site** : https://cle-de-quinze-velo.netlify.app/
 - **URL Figma** : https://www.figma.com/design/MZr5UzzjYW4jhWM6yc0Bt5
 
+Le site est publié sur le sous-domaine `netlify.app`. Nous rattacherons `cle-de-quinze.fr` au projet Netlify dès qu’Infomaniak sera de nouveau accessible.
+
 ## Aperçu local
 
 Depuis le dossier du dépôt, lance un serveur statique, par exemple avec `python -m http.server 8000`, puis ouvre [l’accueil local](http://localhost:8000/index.html). Le serveur local permet aussi de vérifier la vidéo et sa piste de sous-titres.

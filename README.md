@@ -12,10 +12,8 @@
 
 - **Nom** : Erol YALCIN-COLLINS
 - **Groupe** : Gr B2
-- **URL du site** : à renseigner lors de la mise en ligne du vendredi 11 décembre.
+- **URL du site** : https://cle-de-quinze-velo.netlify.app/
 - **URL Figma** : https://www.figma.com/design/MZr5UzzjYW4jhWM6yc0Bt5
-
-Les quatre champs sont obligatoires. Complète l’adresse de ton site dès ta première mise en ligne.
 
 ## Aperçu local
 

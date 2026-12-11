@@ -1,4 +1,5 @@
 // Carrousel des prochains ateliers : les trois cartes restent visibles sans JavaScript.
+// https://cle-de-quinze-velo.netlify.app/
 const pisteAteliers = document.querySelector(".carrousel__cartes");
 const cartesAccueil = [...pisteAteliers.querySelectorAll(".carte-atelier")];
 const commandesAteliers = document.querySelector(".carrousel__commandes");

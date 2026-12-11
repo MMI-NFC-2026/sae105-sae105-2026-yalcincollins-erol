@@ -1,5 +1,5 @@
 // Code généré avec Codex (GPT-6). Demande : « Il faudra faire que la partie pour aujourdjui. »
-// Démonstration locale : http://localhost:8000/index.html (menu partagé par les sept pages).
+// https://cle-de-quinze-velo.netlify.app/ (menu partagé par les pages du site).
 // Le dialogue natif gère Échap et le focus dans le menu.
 // Source : https://developer.mozilla.org/fr/docs/Web/HTML/Reference/Elements/dialog
 

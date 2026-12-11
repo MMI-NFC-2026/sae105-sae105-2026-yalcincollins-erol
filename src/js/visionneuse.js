@@ -1,6 +1,6 @@
 // Demande de Karim Benali, ticket #3. Réalisé avec l’aide de Codex (GPT-6).
-// http://localhost:8000/atelier-crevaison.html
-// http://localhost:8000/atelier-freins.html
+// https://cle-de-quinze-velo.netlify.app/atelier-crevaison.html
+// https://cle-de-quinze-velo.netlify.app/atelier-freins.html
 const visionneuse = document.querySelector(".visionneuse");
 const liensPhotos = [...document.querySelectorAll(".fiche__agrandir")];
 

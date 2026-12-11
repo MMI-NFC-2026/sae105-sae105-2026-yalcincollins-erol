@@ -106,3 +106,10 @@ Le carrousel présente une carte à la fois et boucle entre les trois ateliers. 
 - **Demande reçue par Codex (GPT-6)** Traiter la demande de Léa Morel sur le site et dans Figma, mettre en forme les pages intérieures et réaliser le défi Ludique puis le carrousel.
 - **Choix effectués par Codex** Réemploi des couleurs, polices et composants de la charte. Le bouton de l’annonce cible le formulaire existant. Les cartes du carrousel partagent le même emplacement pour que les commandes restent à la même hauteur.
 - **Ticket GitHub** La demande de Léa porte le numéro #2 dans ce dépôt. Le commit « Relie l’annonce au ticket client (closes #2) » rattache la modification à ce ticket. La pull request Feedback porte le numéro #1.
+
+### 11 décembre 2026 — Photos des fiches d’atelier
+
+- **Demande de Karim Benali, ticket #3.** Ouvrir la grande photo ou une vignette, feuilleter les trois photos et revenir à la même place dans la fiche.
+- **Réalisation avec Codex (GPT-6).** Chaque photo est un lien vers son WebP. Le script commun ouvre un dialogue natif et lit le texte alternatif et la légende dans la fiche. Il garde en mémoire le lien d’ouverture, même quand on change de photo. Le CSS conserve les proportions de l’image et bloque le défilement de l’arrière-plan.
+- **Contrôle local.** Dans Chrome, les six points d’entrée ont été essayés à 240, 360, 640 et 1 280 px de large. Après passage de la première à la dernière photo, le bouton Fermer et la touche Échap rendent le focus à la photo de départ et conservent le défilement. Les vignettes sans légende s’ouvrent avec leur propre texte alternatif. Les six liens directs ont aussi été suivis avec JavaScript désactivé.
+- **Maquette.** Chaque photo ouvre son propre état. Les boutons du prototype passent à l’état voisin ou ferment la fenêtre. [Visionneuse Crevaison](https://www.figma.com/design/MZr5UzzjYW4jhWM6yc0Bt5?node-id=58-503) · [Visionneuse Freins](https://www.figma.com/design/MZr5UzzjYW4jhWM6yc0Bt5?node-id=58-559)

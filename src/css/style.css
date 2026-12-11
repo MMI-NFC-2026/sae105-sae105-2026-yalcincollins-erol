@@ -32,7 +32,7 @@
   background: var(--couleur-surface-alternative);
 }
 
-html:has(.menu[open]) {
+html:has(dialog[open]) {
   overflow: hidden;
 }
 
@@ -621,6 +621,64 @@ html:has(.menu[open]) {
   aspect-ratio: 1;
   border-radius: var(--rayon-carte);
   object-fit: cover;
+}
+
+.visionneuse {
+  inline-size: min(calc(100% - var(--espace-16)), 70rem);
+  max-inline-size: none;
+  max-block-size: calc(100dvh - var(--espace-16));
+  padding: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  border: var(--bordure) solid var(--couleur-bordure);
+  border-radius: var(--rayon-carte);
+  background: var(--couleur-surface);
+  color: var(--couleur-texte);
+}
+
+.visionneuse::backdrop {
+  background: rgb(31 26 51 / 80%);
+}
+
+.visionneuse__entete,
+.visionneuse__commandes {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--espace-8);
+  padding: var(--espace-8) var(--espace-12);
+}
+
+.visionneuse .bouton {
+  min-block-size: var(--cible);
+  padding: var(--espace-4) var(--espace-12);
+  font-size: var(--texte-14);
+}
+
+.visionneuse__position {
+  font-weight: var(--graisse-forte);
+}
+
+.visionneuse__cadre {
+  block-size: clamp(5rem, min(105vw, 100dvh - 12rem), 42rem);
+  background: var(--couleur-texte);
+}
+
+.visionneuse__cadre img {
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: contain;
+}
+
+.visionneuse__legende {
+  padding: var(--espace-8) var(--espace-12) 0;
+  color: var(--couleur-texte-secondaire);
+  font-size: var(--texte-14);
+}
+
+.visionneuse__precedente img {
+  rotate: 180deg;
 }
 
 .citation {

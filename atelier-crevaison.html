@@ -10,6 +10,7 @@
   <link rel="stylesheet" href="src/css/charte.css">
   <link rel="stylesheet" href="src/css/style.css">
   <script src="src/js/menu.js" defer></script>
+  <script src="src/js/visionneuse.js" defer></script>
 </head>
 <body>
   <a class="lien-evitement" href="#contenu">Aller au contenu</a>
@@ -128,6 +129,26 @@
       </section>
     </article>
   </main>
+  <dialog class="visionneuse" id="photos-atelier" aria-label="Photos de l’atelier">
+    <div class="visionneuse__entete">
+      <p class="visionneuse__position" role="status"></p>
+      <form method="dialog">
+        <button class="bouton bouton--contour" type="submit">Fermer</button>
+      </form>
+    </div>
+    <figure>
+      <div class="visionneuse__cadre"></div>
+      <figcaption class="visionneuse__legende" hidden></figcaption>
+    </figure>
+    <div class="visionneuse__commandes">
+      <button class="bouton bouton--contour visionneuse__precedente" type="button" aria-label="Photo précédente">
+        <img src="src/icones/fleche-contour.svg" alt="" width="24" height="24"> Précédente
+      </button>
+      <button class="bouton bouton--contour visionneuse__suivante" type="button" aria-label="Photo suivante">
+        Suivante <img src="src/icones/fleche-contour.svg" alt="" width="24" height="24">
+      </button>
+    </div>
+  </dialog>
   <footer class="pied-page">
     <div class="pied-page__contenu">
       <a class="marque marque--inverse" href="index.html"><img src="src/icones/cle-inverse.svg" alt="" width="24" height="24"> Clé de 15</a>

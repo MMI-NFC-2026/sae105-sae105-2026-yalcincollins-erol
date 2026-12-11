@@ -760,6 +760,41 @@ html:has(dialog[open]) {
   font: var(--graisse-titre) var(--texte-21)/var(--interligne-petit-titre) var(--police-titre);
 }
 
+.erreur {
+  justify-items: start;
+  padding-block-start: var(--espace-48);
+}
+
+.erreur__lien {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: var(--cible);
+  font-weight: var(--graisse-forte);
+}
+
+.recherche {
+  display: grid;
+  gap: var(--espace-16);
+  inline-size: 100%;
+}
+
+.recherche label {
+  font-weight: var(--graisse-forte);
+}
+
+.recherche input {
+  border-width: 2px;
+}
+
+.recherche [role="status"]:empty {
+  display: none;
+}
+
+.recherche__resultats {
+  margin: 0;
+  padding-inline-start: var(--espace-24);
+}
+
 .contact:target {
   scroll-margin-block-start: var(--espace-24);
 }

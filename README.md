@@ -12,10 +12,10 @@
 
 - **Nom** : Erol YALCIN-COLLINS
 - **Groupe** : Gr B2
-- **URL du site** : https://cle-de-quinze-velo.netlify.app/
+- **URL du site** : https://cle-de-15.yalcin-collins-erol.fr/
 - **URL Figma** : https://www.figma.com/design/MZr5UzzjYW4jhWM6yc0Bt5
 
-Le site est publié sur le sous-domaine `netlify.app`. Nous rattacherons `cle-de-quinze.fr` au projet Netlify dès qu’Infomaniak sera de nouveau accessible.
+Après avoir relié mon sous-domaine géré chez Infomaniak (suite au probleme des serveurs du vendredi 11/12) à Netlify, j’ai pu y publier le site le 13 décembre 2026 à 15 h 42 (heure de Paris).
 
 ## Aperçu local
 

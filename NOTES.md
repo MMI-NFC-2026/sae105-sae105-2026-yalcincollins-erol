@@ -119,4 +119,8 @@ Le carrousel présente une carte à la fois et boucle entre les trois ateliers. 
 - **Page 404 et recherche.** La page reprend la maquette. La recherche compare les mots saisis aux intitulés des sept pages et à leurs mots-clés. Les adresses à partir de la racine restent valables lorsque l’erreur survient dans un sous-dossier.
 - **Formulaire.** Le navigateur vérifie les champs obligatoires, le format du courriel et le consentement avant l’envoi. Le balisage prépare la collecte via Netlify Forms. [Configuration de Netlify Forms](https://docs.netlify.com/manage/forms/setup/)
 - **Vidéo.** Le montage reprend le plan de CityXcape, trois plans d’atelier d’Ashish Jatiani et deux cartons composés avec les photos et la charte du site. La vidéo dure 1 min 30 et pèse 4,81 Mo. La piste WebVTT décrit chaque plan.
-- **Hébergement.** Le README donne l’adresse publique Netlify. Le domaine `cle-de-quinze.fr` reste en attente de résolution DNS.
+- **Hébergement.** Le README indiquait alors l’adresse en `netlify.app`.
+
+### 13 décembre 2026 — Publication sur mon sous-domaine
+
+J’ai réussi à relier mon sous-domaine géré chez Infomaniak à Netlify. J’ai ainsi pu publier le site à 15 h 42 (heure de Paris) à l’adresse [cle-de-15.yalcin-collins-erol.fr](http://cle-de-15.yalcin-collins-erol.fr/).
